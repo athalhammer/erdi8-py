@@ -195,7 +195,7 @@ class E8Test(unittest.TestCase):
         self.assertRaises(ValueError, e8.encode_four_bytes, [12, 12, 12, 12, 12])
         self.assertRaises(ValueError, e8.encode_four_bytes, (12, 12, 12, 12))
 
-    def test_encode_four_bytes(self):
+    def test_encode_four_bytes_pass(self):
         e8 = Erdi8()
         e8.encode_four_bytes([12, 12, 12, 12])
         e8.encode_four_bytes(bytes("asdf", "utf-8"))

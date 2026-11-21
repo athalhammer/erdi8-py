@@ -230,7 +230,7 @@ $ python3
 ```
 
 ### Advanced (encode bytes)
-`erdi8`, by default works with integer representations. In particular, it represents any larger sequence of bytes as an integer. There are two main assumptions: 1) The size of the integers is usually small as one of the goals is concise identifiers. 2) The data is static and we are *not* considering streams of data (at the time of encoding the beginning we don't know the end yet). However, these assumptions may be wrong or may not hold for your use case. Therefore, we offer a method that can encode four bytes as erdi8 at a time. It results in junks of `erdi8` identifiers of length seven that can be concatenated if needed. The respective function is called `encode_four_bytes`.
+`erdi8`, by default works with integer representations. In particular, it represents any larger sequence of bytes as an integer. There are two main assumptions: 1) The size of the integers is usually small as one of the goals is concise identifiers. 2) The data is static and we are *not* considering streams of data (at the time of encoding the beginning we don't know the end yet). However, these assumptions may be wrong or may not hold for your use case. Therefore, we offer a method that can encode four bytes as erdi8 at a time. It results in chunks of `erdi8` identifiers of length seven that can be concatenated if needed. The respective function is called `encode_four_bytes`.
 
 ```
 $ python3
@@ -259,7 +259,7 @@ Run a light-weight erdi8 identifier service via [fasterid](https://github.com/at
 ## Test cases
 
 ```
-$ python3 -m unittest test/erdi8_test.py 
+$ python3 -m unittest test/erdi8_test.py
 ```
 
 ## FAQ

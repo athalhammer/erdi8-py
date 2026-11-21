@@ -40,7 +40,7 @@ from typing import TypedDict, List, Optional, Tuple
 
 class ComputedStride(TypedDict):
     """
-    Custom type for computed stride. It resturns the effective stride as well as
+    Custom type for computed stride. It returns the effective stride as well as
     a list of candidates that were not suitable due to not having a greatest
     common denominator of 1 with the actual size of the space.
     """
